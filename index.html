@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+header{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    border:5px solid white;
+    margin-bottom:15px;
+}
+
+nav{
+    background:#222;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#0d6efd;
+}
+
+section{
+    max-width:900px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#0d6efd;
+    margin-bottom:15px;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.skill{
+    background:#0d6efd;
+    color:white;
+    padding:10px 20px;
+    border-radius:20px;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.project{
+    background:#f8f9fa;
+    padding:20px;
+    border-radius:10px;
+    border-left:5px solid #0d6efd;
+}
+
+button{
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+button:hover{
+    background:#084298;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="img1.jpg" alt="Profile Picture" width="600px">
+    <h1>John Doe</h1>
+    <p>Frontend Web Developer</p>
+    <button onclick="welcome()">Say Hello 👋</button>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hello! I'm John Doe, a passionate web developer who enjoys building
+        beautiful and responsive websites using HTML, CSS, and JavaScript.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Bootstrap</div>
+        <div class="skill">React</div>
+        <div class="skill">Git</div>
+    </div>
+
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects">
+
+        <div class="project">
+            <h3>Portfolio Website</h3>
+            <p>A personal portfolio website using HTML, CSS, and JavaScript.</p>
+        </div>
+
+        <div class="project">
+            <h3>Calculator App</h3>
+            <p>A simple calculator with basic arithmetic operations.</p>
+        </div>
+
+        <div class="project">
+            <h3>Weather App</h3>
+            <p>Shows weather information using a weather API.</p>
+        </div>
+
+        <div class="project">
+            <h3>To-Do List</h3>
+            <p>Manage daily tasks with add and delete features.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+
+    <p><strong>Name:</strong> John Doe</p>
+    <p><strong>Email:</strong> johndoe@email.com</p>
+    <p><strong>Phone:</strong> +91 9876543210</p>
+    <p><strong>Location:</strong> India</p>
+
+    <button onclick="contactMessage()">Contact Me</button>
+</section>
+
+<footer>
+    <p>© 2026 John Doe | All Rights Reserved</p>
+</footer>
+
+<script>
+function welcome(){
+    alert("Welcome to my portfolio! 😊");
+}
+
+function contactMessage(){
+    alert("Thank you for visiting! You can contact me via email.");
+}
+</script>
+
+</body>
+</html>
